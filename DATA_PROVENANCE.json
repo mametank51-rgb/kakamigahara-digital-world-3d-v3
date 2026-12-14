@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-15",
+  "key_code": "21213216002",
+  "v2": {
+    "date": "2026-12-15",
+    "region": "各務原市上戸町 国勢調査6区画 + 周辺",
+    "v1": {
+      "accessed": "2026-12-14",
+      "area": "Kakamigahara, Gifu, Japan and adjacent context",
+      "sources": [
+        {
+          "provider": "OpenStreetMap / Geofabrik",
+          "url": "https://download.geofabrik.de/asia/japan/chubu/chubu-261213.osm.pbf",
+          "terms": "ODbL 1.0",
+          "termsURL": "https://www.openstreetmap.org/copyright",
+          "region": "Chubu 2026-12-13T21:20:59Z",
+          "processing": "clip, project, simplify, classify, merge line strings, triangulate, rasterize, gzip",
+          "redistribution": "credit, share derivative database under ODbL",
+          "sha256": "f5f93816992ac604552d178ee258cc9304a4bb5bbb6663c149cd5688b90decbd"
+        },
+        {
+          "provider": "Microsoft",
+          "url": "https://minedbuildings.z5.web.core.windows.net/global-buildings/2026-02-03/global-buildings.geojsonl/RegionName=Japan/quadkey=133002030/part-00100-4feead82-d499-422b-94cb-c036c212127a.c000.csv.gz",
+          "terms": "CDLA Permissive 2.0",
+          "termsURL": "https://cdla.dev/permissive-2-0/",
+          "region": "Japan 133002030",
+          "processing": "filter overlaps, project, infer height, rasterize, gzip",
+          "redistribution": "include CDLA.txt",
+          "sha256": "7d7526db35a12b8658af472af2cef8166074d9f950c55f95e04e7b53b17de3ff"
+        },
+        {
+          "provider": "Mapzen / USGS",
+          "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N35/N35E136.hgt.gz",
+          "terms": "USGS global terrain / Mapzen attribution",
+          "termsURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+          "region": "N35E136",
+          "processing": "bilinear sampling, smoothing, decimetre quantization",
+          "redistribution": "preserve source notices",
+          "sha256": "9262d33cd8ff7aa75d5446230fa47079efa98dd8cc26964aaecc149c8cb9df18"
+        },
+        {
+          "provider": "Mapzen / USGS",
+          "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N35/N35E137.hgt.gz",
+          "terms": "USGS global terrain / Mapzen attribution",
+          "termsURL": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+          "region": "N35E137",
+          "processing": "bilinear sampling, smoothing, decimetre quantization",
+          "redistribution": "preserve source notices",
+          "sha256": "666737a956aa251e97a2ee17a51da9a85971b64cdfba46d410cd1c1f1795373b"
+        }
+      ],
+      "engine": {
+        "name": "three@0.180.0",
+        "url": "https://registry.npmjs.org/three/-/three-0.180.0.tgz",
+        "license": "MIT",
+        "redistribution": "include license",
+        "processing": "bundled with esbuild"
+      }
+    },
+    "sources": [
+      {
+        "provider": "国土地理院 全国最新写真（シームレス）",
+        "url": "https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/18/{x}/{y}.jpg",
+        "x": [
+          230717,
+          230727
+        ],
+        "y": [
+          103488,
+          103497
+        ],
+        "terms": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+        "processing": "mosaic, texture, masks, polygon alignment",
+        "redistribution": "modified, credit and indicate processing",
+        "captureDate": null
+      },
+      {
+        "provider": "総務省統計局 令和2年国勢調査",
+        "url": "https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212020&code=21213&coordSys=1&format=shape&downloadType=5",
+        "processing": "JGD2000 to local metres, union",
+        "terms": "https://www.e-stat.go.jp/terms-of-use",
+        "redistribution": "attribution and processing notice"
+      }
+    ]
+  },
+  "photo": {
+    "crop": [
+      250,
+      740,
+      900,
+      890
+    ],
+    "projection": "EPSG:3857 tiles; local scale",
+    "capture": null
+  },
+  "dem": {
+    "url": "https://cyberjapandata.gsi.go.jp/xyz/dem1a_png/17/{x}/{y}.png",
+    "x": [
+      115358,
+      115360
+    ],
+    "y": [
+      51745,
+      51747
+    ],
+    "redistribution": false,
+    "terms": "https://maps.gsi.go.jp/development/ichiran.html",
+    "bytes": 436722
+  },
+  "sha256": {
+    "normal.webp": "969093acbedb889e9d87118a3444a9d66a804d0e03a9b9bc1a15b15494c7d5f3",
+    "soil.webp": "22772bdceb31119c1c482aaafff5072cc0597408f4df6c75458f71d9c898e508",
+    "wall.webp": "b02da11d5e1a0609f1022beb68a76c1d851be631b6b255670ccd6258d4044533",
+    "ortho.webp": "8a54ba5c82ee14291e6163030844b071208574fcfa42bb79001f8f2b9860cc39",
+    "road.webp": "0f547db791f2a6ce5a675661fb1cdc31cdf4ea6da90b1a6a27930d0b79f1d8ef",
+    "tile.webp": "644fe081219fd863641e120ada844863ea05b1066cf0be4ffc837eab5f5005e3",
+    "scene.json": "31a5fb2c9b9e681f778a86da1ab89e85a2209a3756e4c106db1315e575e448d7",
+    "buildings.json": "4bf35164376c44b007245d0cc9cede06e183d8b80728bd6b681ecb38cdc27c0c",
+    "base.json": "eaed38bff75a4f524d894f65f8d7d176616a6aa94b1b749a08550753732be8c6",
+    "world.js": "894ef1d4c95c26e0ec3930c92f7d9e62852989c3958f4e9172635fb029884aee"
+  }
+}
